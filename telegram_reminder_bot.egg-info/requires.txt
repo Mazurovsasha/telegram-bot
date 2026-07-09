@@ -1,0 +1,7 @@
+aiogram<4,>=3.27
+aiosqlite<1,>=0.21
+python-dotenv<2,>=1.0
+
+[dev]
+pytest<9,>=8
+pytest-asyncio<2,>=1

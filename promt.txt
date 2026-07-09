@@ -1,0 +1,33 @@
+Есть задача
+
+Задание
+Написать Telegram-бота, который ставит простые напоминания вида «через N минут» и присылает сообщение по таймеру.
+Команды
+Постановка напоминания
+ /remind <минуты> <текст>
+ Пример: /remind 5 Встать и размяться
+
+
+Список активных напоминаний
+ /reminders
+ Бот возвращает список активных напоминаний текущего пользователя с нумерацией.
+
+
+Отмена напоминания
+ /cancel <номер>
+ <номер> — номер напоминания из списка /reminders.
+
+весь промт сохраняй в отдельный файл
+
+давай все развернем локально в docker
+
+Implement the plan as specified, it is attached for your reference. Do NOT edit the plan file itself.
+
+To-do's from the plan have already been created. Do not create them again. Mark them as in_progress as you work, starting with the first one. Don't stop until you have completed all the to-dos.
+
+уменьши кол вл слоев
+
+
+запускай бота в докере
+
+Создай promt.txt и внеси в него промты, которые я использовал

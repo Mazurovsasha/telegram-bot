@@ -1,0 +1,13 @@
+services:
+  reminder-bot:
+    build: .
+    env_file:
+      - .env
+    environment:
+      REMINDERS_DB_PATH: /data/reminders.sqlite3
+    volumes:
+      - reminders-data:/data
+    restart: unless-stopped
+
+volumes:
+  reminders-data:
